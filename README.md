@@ -1,3 +1,6 @@
+> [!CAUTION]
+> # This repository has been archived.
+
 # TypeScript Color Utilities
 
 A toolkit of library-agnostic TypeScript and JavaScript utilities for creating and managing colors.
